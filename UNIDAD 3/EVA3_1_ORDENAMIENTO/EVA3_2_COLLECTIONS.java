@@ -12,24 +12,11 @@ public class main {
         lista.add(700);
         lista.add(200);
         
-        //CREAMOS UN COMPARATOR
         Comparator comparator = new Comparator(){
             @Override 
             public int compare (Object o1, Object o2){
                 int val1 = (int)o1;
                 int val2 = (int)o2;
-                
-                //el compare regresa un valor entero, que significa:
-                //positivo --> o1 es mayor 
-                // cero    --> o1 y o2 son iguales
-                //negativo --> 02 es mayor
-               /*  if (val1 > val2)
-                    return 1000;
-                else if (val1 == val2)
-                    return 0;
-                else 
-                    return -1;
-                */
                 return val1 - val2;
                 
             }
